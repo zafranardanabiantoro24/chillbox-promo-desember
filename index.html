@@ -3,76 +3,193 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Promo Desember - Chill Box Kalisuren</title>
+  <title>Chill Box Kalisuren — Promo Desember</title>
   <style>
+    :root {
+      --navy: #092c47;
+      --ice: #16659c;
+      --frost: #e6f4fc;
+      --line: #cfe3f0;
+      --wa: #16a34a;
+      --wa-dark: #12803a;
+      --ink: #12202b;
+      --muted: #536675;
+    }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      background: #f3f7fa;
-      color: #16222c;
+      font-family: system-ui, -apple-system, Arial, sans-serif;
+      background:
+        radial-gradient(circle at top, #d9effc 0%, #eef6fb 48%, #f6fafd 100%);
+      color: var(--ink);
       line-height: 1.5;
     }
     .hero {
-      background: linear-gradient(135deg, #0b3c5d, #1d6fa5);
-      color: #ffffff;
+      background: linear-gradient(155deg, var(--navy) 0%, var(--ice) 68%, #2889c7 100%);
+      color: #fff;
+      padding: 32px 18px 28px;
       text-align: center;
-      padding: 36px 20px;
+      border-bottom: 4px solid #7cc6fe;
+    }
+    .hero-inner { max-width: 720px; margin: 0 auto; }
+    .hero-logo {
+      width: 112px;
+      height: 112px;
+      object-fit: cover;
+      border-radius: 50%;
+      background: #fff;
+      padding: 4px;
+      border: 3px solid #7cc6fe;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+      display: block;
+      margin: 0 auto 12px;
     }
     .badge {
       display: inline-block;
-      background: rgba(255, 255, 255, 0.18);
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.28);
       padding: 5px 12px;
       border-radius: 999px;
-      font-size: 13px;
-      margin: 0 0 10px;
+      font-size: 12px;
+      letter-spacing: 0.3px;
     }
-    .hero h1 { margin: 0; font-size: 32px; }
-    .tagline { margin: 6px 0 0; opacity: 0.92; }
-    .period { margin: 12px 0 20px; font-size: 14px; font-weight: bold; }
-    .container { max-width: 900px; margin: 0 auto; padding: 24px 16px 48px; }
-    .container h2 { margin: 0 0 14px; font-size: 20px; }
-    .grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    .hero h1 {
+      margin: 10px 0 4px;
+      font-size: 32px;
+      letter-spacing: -0.5px;
+    }
+    .tagline { margin: 0; opacity: 0.92; font-size: 15px; }
+    .period {
+      margin: 12px 0 18px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #dff3ff;
+    }
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 16px;
+    }
+    .trust-pill {
+      font-size: 12px;
+      background: rgba(9, 44, 71, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      padding: 5px 11px;
+      border-radius: 999px;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 22px 16px 40px;
+    }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .section-head h2 { margin: 0; font-size: 20px; }
+    .section-head span { font-size: 12px; color: var(--muted); }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
     .card {
-      background: #ffffff;
-      border-radius: 12px;
-      padding: 18px;
-      box-shadow: 0 4px 14px rgba(11, 60, 93, 0.08);
-      border: 1px solid #e2ecf3;
+      background: #fff;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--ice);
+      box-shadow: 0 10px 24px rgba(9, 44, 71, 0.07);
+      display: flex;
+      flex-direction: column;
+    }
+    .card-img {
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+      display: block;
+      background: var(--frost);
+    }
+    .card-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
     }
     .card-badge {
-      display: inline-block;
-      background: #e6f4ea;
+      background: #e6f6ec;
       color: #137333;
-      font-size: 12px;
-      font-weight: bold;
+      font-size: 11px;
+      font-weight: 700;
       padding: 4px 10px;
       border-radius: 999px;
     }
+    .discount-tag {
+      background: #fff3cd;
+      color: #7c4a00;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
     .card h3 { margin: 10px 0 6px; font-size: 18px; }
-    .price-old { margin: 0; color: #7a8b99; text-decoration: line-through; font-size: 14px; }
-    .price-promo { margin: 2px 0 8px; color: #0b3c5d; font-size: 22px; font-weight: bold; }
-    .card-note { margin: 0 0 14px; font-size: 14px; color: #465866; }
+    .price-old {
+      margin: 0;
+      font-size: 13px;
+      color: #7b8d9b;
+      text-decoration: line-through;
+    }
+    .price-promo {
+      margin: 2px 0 8px;
+      font-size: 23px;
+      font-weight: 800;
+      color: var(--navy);
+    }
+    .card-note {
+      margin: 0 0 14px;
+      font-size: 14px;
+      color: var(--muted);
+      flex: 1;
+    }
     .btn-wa {
       display: inline-block;
-      background: #16a34a;
-      color: #ffffff;
+      background: var(--wa);
+      color: #fff;
       text-decoration: none;
-      font-weight: bold;
+      font-weight: 700;
       padding: 12px 18px;
-      border-radius: 8px;
+      border-radius: 10px;
       font-size: 15px;
+      box-shadow: 0 6px 16px rgba(22, 163, 74, 0.25);
     }
+    .btn-wa:active { background: var(--wa-dark); transform: scale(0.99); }
     .btn-card { width: 100%; text-align: center; }
     .info-box {
-      margin-top: 24px;
-      background: #ffffff;
-      border-radius: 12px;
+      margin-top: 20px;
+      background: #fff;
+      border-radius: 16px;
       padding: 18px;
-      border: 1px solid #e2ecf3;
+      border: 1px solid var(--line);
     }
     .info-box h3 { margin: 0 0 8px; font-size: 17px; }
-    .info-box p { margin: 4px 0; color: #465866; font-size: 14px; }
+    .info-box p { margin: 4px 0; font-size: 14px; color: var(--muted); }
+    .footer-note {
+      text-align: center;
+      margin-top: 22px;
+      font-size: 12px;
+      color: var(--muted);
+    }
     @media (min-width: 680px) {
       .grid { grid-template-columns: repeat(2, 1fr); }
     }
@@ -80,17 +197,28 @@
 </head>
 <body>
   <header class="hero">
-    <p id="store-badge" class="badge">Promo Desember</p>
-    <h1 id="store-name">Chill Box</h1>
-    <p id="store-tagline" class="tagline">Your everyday frozen needs</p>
-    <p id="promo-period" class="period"></p>
-    <a id="wa-main-btn" class="btn-wa" href="#" target="_blank" rel="noopener">
-      Pesan via WhatsApp
-    </a>
+    <div class="hero-inner">
+      <img src="./logo.jpg" alt="Logo Chill Box Kalisuren" class="hero-logo" />
+      <span id="store-badge" class="badge">Promo Desember</span>
+      <h1 id="store-name">Chill Box</h1>
+      <p id="store-tagline" class="tagline">Your everyday frozen needs</p>
+      <p id="promo-period" class="period"></p>
+      <a id="wa-main-btn" class="btn-wa" href="#" target="_blank" rel="noopener">
+        Pesan via WhatsApp
+      </a>
+      <div class="trust-row">
+        <span class="trust-pill">Suhu terjaga</span>
+        <span class="trust-pill">Area Kalisuren</span>
+        <span class="trust-pill">Order cepat via WA</span>
+      </div>
+    </div>
   </header>
 
   <main class="container">
-    <h2>Daftar Paket Promo</h2>
+    <div class="section-head">
+      <h2>Daftar Paket Promo</h2>
+      <span>Stok terbatas</span>
+    </div>
     <div id="promo-list" class="grid"></div>
 
     <section class="info-box">
@@ -98,6 +226,8 @@
       <p id="pickup-info"></p>
       <p id="store-hours"></p>
     </section>
+
+    <p class="footer-note">Chill Box Kalisuren • Harga &amp; ketersediaan mengikuti stok toko</p>
   </main>
 
   <script>
@@ -105,7 +235,7 @@
       brandName: "Chill Box",
       tagline: "Your everyday frozen needs",
       branch: "Kalisuren",
-      whatsappNumber: "6285693740896",
+      whatsappNumber: "628XXXXXXXXXX",
       promoPeriod: "Berlaku s.d. 31 Desember 2026",
       pickupInfo: "Ambil di toko Kalisuren atau pesan antar area sekitar (ongkir menyesuaikan)",
       hours: "Setiap hari, 08.00 - 21.00 WIB",
@@ -114,15 +244,17 @@
 
     const PROMO_ITEMS = [
       {
-        name: "Paket Hemat Akhir Jaman",
+        name: "Paket Hemat Akhir Tahun",
         badge: "Best Seller",
+        image: "",
         originalPrice: 95000,
         promoPrice: 82000,
         note: "Isi 3 item pilihan — stok terbatas"
       },
       {
-        name: "Paket Lauk Praktis Menuju Surga",
-        badge: "Hemat 15%",
+        name: "Paket Lauk Praktis",
+        badge: "Pilihan Keluarga",
+        image: "",
         originalPrice: 60000,
         promoPrice: 51000,
         note: "Cocok buat stok kulkas harian atau bekal"
@@ -135,6 +267,11 @@
         currency: "IDR",
         maximumFractionDigits: 0
       }).format(amount);
+    }
+
+    function getDiscountPercent(orig, promo) {
+      if (!orig || orig <= promo) return "";
+      return `Hemat ${Math.round(((orig - promo) / orig) * 100)}%`;
     }
 
     function buildWhatsAppUrl(item = null) {
@@ -160,18 +297,30 @@
     document.getElementById("store-hours").textContent = STORE_CONFIG.hours;
     document.getElementById("wa-main-btn").href = buildWhatsAppUrl(null);
 
-    document.getElementById("promo-list").innerHTML = PROMO_ITEMS.map((item) => `
-      <article class="card">
-        <span class="card-badge">${item.badge || "Promo"}</span>
-        <h3>${item.name}</h3>
-        <p class="price-old">${formatRupiah(item.originalPrice)}</p>
-        <p class="price-promo">${formatRupiah(item.promoPrice)}</p>
-        <p class="card-note">${item.note || ""}</p>
-        <a class="btn-wa btn-card" href="${buildWhatsAppUrl(item)}" target="_blank" rel="noopener">
-          Pesan Paket Ini
-        </a>
-      </article>
-    `).join("");
+    document.getElementById("promo-list").innerHTML = PROMO_ITEMS.map((item) => {
+      const disc = getDiscountPercent(item.originalPrice, item.promoPrice);
+      const imgHtml = item.image
+        ? `<img class="card-img" src="${item.image}" alt="${item.name}" loading="lazy" />`
+        : "";
+      return `
+        <article class="card">
+          ${imgHtml}
+          <div class="card-body">
+            <div class="card-top">
+              <span class="card-badge">${item.badge || "Promo"}</span>
+              ${disc ? `<span class="discount-tag">${disc}</span>` : ""}
+            </div>
+            <h3>${item.name}</h3>
+            <p class="price-old">${formatRupiah(item.originalPrice)}</p>
+            <p class="price-promo">${formatRupiah(item.promoPrice)}</p>
+            <p class="card-note">${item.note || ""}</p>
+            <a class="btn-wa btn-card" href="${buildWhatsAppUrl(item)}" target="_blank" rel="noopener">
+              Pesan Paket Ini
+            </a>
+          </div>
+        </article>
+      `;
+    }).join("");
   </script>
 </body>
 </html>
